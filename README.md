@@ -4,16 +4,20 @@ I'am a Computer Engineering college student based in Philippines
 I built things what comes to my mind or a school project.
 
 Programming Languages I know and used:
-🐍 Python (Beginner) 
+🐍 Python (Intermediate)
 ☕ Java (Intermediate)  
-🌐 HTML, CSS, JavaScript 
-🗄️ SQL (Basic)  
+🌐 Javascript (Intermediate)
+🗄️ SQL (Intermediate) 
+😏 HTML,CSS? (idk if they are programming language but im good)
+
 
 I'm currently learning:
-Phyton and Web Development this year.
+Phyton, OOP and Web Development this year.
 Going to learn maybe Networking or Software next year.
 
-looking for tips and help that can help ne improve my programming skills and journey.
+Could help me choose what specialization should i choose? Machine Learning, System Development or Cyber security.
+
+looking for tips and help that can help me improve my programming skills and journey.
 
 Fun fact about me:
 📱 Coding using a mobile device
