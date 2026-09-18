@@ -11,11 +11,10 @@ Programming Languages I know and used:
 😏 HTML,CSS? (idk if they are programming language but im good)
 
 
-I'm currently learning:
-Phyton, OOP and Web Development this year.
-Going to learn maybe Networking or Software next year.
+I'm currently learning Computer Engineering specializing in Machine Learning, Even though i wanted Software Engineering but it seems fate decides otherwise.
 
-Could help me choose what specialization should i choose? Machine Learning, System Development or Cyber security.
+I chosen Machine learning for the future since most of the software engineering  in this economy 😭 need some data analytics and some knowledge about ai. Did I pick the right thing or should i stay in software simce theres my passion? 
+
 
 looking for tips and help that can help me improve my programming skills and journey.
 
