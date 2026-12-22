@@ -4,6 +4,7 @@ I'am a Computer Engineering college student based in Philippines
 I built things what comes to my mind or a school project.
 
 Programming Languages I know and used:
+🅿️ PHP (basics) 
 🐍 Python (Intermediate)
 ☕ Java (Intermediate)  
 🌐 Javascript (Intermediate)
